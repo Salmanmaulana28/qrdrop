@@ -15,7 +15,7 @@ A fast, zero-dependency local **AirDrop-style file & text transfer CLI** between
 Make sure you have Rust and Cargo installed:
 
 ```bash
-git clone [https://github.com/USERNAME_KAMU/qrdrop.git](https://github.com/USERNAME_KAMU/qrdrop.git)
+git clone [https://github.com/Salmanmaulana28/qrdrop.git](https://github.com/Salmanmaulana28/qrdrop.git)
 cd qrdrop
 cargo install --path .
 ```
